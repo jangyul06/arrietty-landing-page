@@ -1,0 +1,692 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Lora", serif;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+section {
+    width: 100%;
+    position: relative;
+}
+
+
+.hero {
+    height: 100vh;
+    min-height: 700px;
+    background-image: url("../images/section 1.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.header {
+
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    padding: 0 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.nav {
+    display: flex;
+    gap: 42px;
+}
+
+.nav span {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.hero-content {
+    position: absolute;
+    left: 7%;
+    top: 55%;
+}
+
+.hero-content h1 {
+    font-size: clamp(75px, 7vw, 125px);
+    font-weight: 800;
+    line-height: 0.9;
+}
+
+.hero-content {
+    position: absolute;
+    left: 7%;
+    top: 55%;
+}
+
+.hero-content h1 {
+    font-size: clamp(75px, 7vw, 125px);
+    font-weight: 800;
+    line-height: 0.9;
+}
+
+
+.hero-button {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+    text-align: center;
+    background-color: #4E2D19;
+    padding: 15px 20px;
+    border-radius: 50px;
+    width: fit-content;
+    white-space: nowrap;
+}
+
+.intro-section {
+    min-height: 820px;
+    position: relative;
+    background-image: url("../images/section 2.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.intro-text {
+    position: absolute;
+    right: 5%;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    text-align: center;
+
+}
+
+.step-label {
+    font-size: 55px;
+    margin-bottom: 35px;
+    font-weight: 800;
+    position: relative;
+    top: 28px;
+}
+
+.intro-text h2 {
+    font-size: 48px;
+}
+
+.intro-text p {
+    max-width: 330px;
+    margin-top: 28px;
+    font-size: 22px;
+}
+
+
+/* =========================================
+   3. COMMON STORY SECTION
+========================================= */
+
+.story-section {
+    min-height: 780px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+}
+
+.story-section-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 12%;
+    text-align: center;
+}
+
+.story-section-text h2 {
+    font-size: 48px;
+}
+
+.story-section-text p {
+    max-width: 360px;
+    margin-top: 35px;
+    font-size: 21px;
+}
+
+.story-section-image {
+    width: 100%;
+    min-height: 780px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.story-section-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 780px;
+    object-fit: contain;
+    object-position: center;
+}
+
+.story-section-2,
+.story-section-4 {
+    direction: rtl;
+}
+
+.story-section-2>*,
+.story-section-4>* {
+    direction: ltr;
+}
+
+/* =========================================
+   4. MORE BUTTON DESIGN
+========================================= */
+
+.more-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 17px 32px;
+    border-radius: 50px;
+    background-color: #4E2D19;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+/* =========================================
+   5. RULES SECTION
+========================================= */
+
+.rules-section {
+    min-height: 900px;
+    padding: 100px 0 100px 5%;
+    display: grid;
+    grid-template-columns: 32% 68%;
+    align-items: center;
+}
+
+.rules-title {
+    text-align: center;
+}
+
+.rules-title span {
+    font-size: 60px;
+}
+
+.rules-title h2 {
+    margin-top: 35px;
+    font-size: 60px;
+    line-height: 1.4;
+}
+
+.rules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.rule-card {
+    width: 85%;
+    min-height: 180px;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+
+    background-color: #ffffff;
+    color: #000000;
+
+    border-radius: 25px 0 0 25px;
+    overflow: hidden;
+}
+
+.rule-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.rule-content {
+    flex: 1;
+    text-align: center;
+    padding: 25px;
+}
+
+.rule-content h3 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.rule-content p {
+    font-size: 26px;
+}
+
+/* =========================================
+   6. NEXT STEP
+========================================= */
+
+.next-section {
+    min-height: 800px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 80px 8%;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+.next-text {
+    position: relative;
+    z-index: 1;
+
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+.next-text h2 {
+    font-size: 55px;
+    line-height: 1.35;
+}
+
+/* =========================================
+   7. BORROWING LIST
+========================================= */
+
+.items-section {
+    min-height: 950px;
+    padding: 75px 6% 90px;
+    background-image: url("../images/section 8.png");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.items-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.items-heading span {
+    display: inline-block;
+    padding: 12px 55px;
+    border-radius: 50px;
+    background-color: #fcedda;
+    color: #57301b;
+    font-size: 55px;
+}
+
+.items-heading h2 {
+    margin-top: 20px;
+    font-size: 55px;
+}
+
+.items-heading p {
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 35px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.item img {
+    width: 240px;
+    height: 240px;
+    object-fit: contain;
+}
+
+.item span {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 50px;
+    background-color: #fcedda;
+    color: #57301b;
+    font-size: 23px;
+}
+
+
+/* =========================================
+   8. HIDDEN HOME
+========================================= */
+
+.home-section {
+    width: 100%;
+    min-height: 950px;
+    padding: 0;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.home-image {
+    width: 100%;
+    height: 950px;
+    overflow: hidden;
+}
+
+.home-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+
+/* =========================================
+   9. CAUTION LIST
+========================================= */
+
+.caution-section {
+    min-height: 900px;
+    padding: 65px 5% 90px;
+
+    background-image: url("../images/section 10.png");
+    background-size: cover;
+    background-position: center;
+
+    color: #25451b;
+}
+
+.caution-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.caution-heading span {
+    display: inline-block;
+
+    padding: 10px 55px;
+    border-radius: 50px;
+
+    background-color: #ffffff;
+    color: #25451b;
+
+    font-size: 55px;
+}
+
+.caution-heading h2 {
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+.caution-heading p {
+    font-size: 28px;
+}
+
+.caution-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 25px;
+
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.caution-card {
+    min-height: 440px;
+    padding: 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 35px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.caution-card img {
+    width: 190px;
+    height: 190px;
+
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.caution-card h3 {
+    margin-top: 18px;
+    font-size: 30px;
+}
+
+.caution-card p {
+    margin-top: 15px;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.cat {
+    background-color: #777367;
+}
+
+.people-card {
+    background-color: #d48a4b;
+}
+
+.cricket {
+    background-color: #999b2e;
+}
+
+.rain {
+    background-color: #91aaa5;
+}
+
+.small-more {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 8px 20px;
+
+    border-radius: 30px;
+    background-color: #ffffff;
+    color: #6b614d;
+
+    font-size: 17px;
+    cursor: default;
+}
+
+
+/* =========================================
+   10. CHARACTER SECTION
+========================================= */
+
+.character-section {
+    min-height: 950px;
+    padding: 65px 5% 90px;
+
+    background-image: url("../images/section 12.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.character-heading {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.character-heading span {
+    display: inline-block;
+
+    padding: 12px 55px;
+    border-radius: 50px;
+
+    background-color: #ffffff;
+    color: #25451b;
+
+    font-size: 60px;
+}
+
+.character-background {
+    min-height: 700px;
+    margin-top: -25px;
+    padding: 100px 4% 60px;
+
+    display: grid;
+    grid-template-columns: 1fr 0.7fr 1fr;
+    align-items: center;
+    gap: 35px;
+
+    background-color: rgba(255, 255, 255, 0.55);
+}
+
+.character-card {
+    min-height: 480px;
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #25451b;
+
+    border-radius: 35px;
+    text-align: center;
+}
+
+.character-card img {
+    width: 170px;
+    height: 170px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.character-card h2 {
+    margin-top: 18px;
+    font-size: 38px;
+}
+
+.character-keywords {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.character-keywords span {
+    font-size: 16px;
+}
+
+.character-card p {
+    margin-top: 15px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.character-silhouette {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   11. FINAL HOME
+========================================= */
+
+/* FINAL HOME SECTION */
+
+.final-home-section {
+    width: 100%;
+    min-height: 850px;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #000000;
+}
+
+/* FINAL HOME IMAGE */
+
+.final-home-image {
+    width: 100%;
+    height: 850px;
+    overflow: hidden;
+}
+
+.final-home-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* =========================================
+   12. ENDING
+========================================= */
+
+.ending-section {
+    min-height: 900px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../images/section 13.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.ending-content {
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: 80px;
+}
+
+.ending-message {
+    width: min(800px, 80%);
+    margin-top: 35px;
+    padding: 22px 30px;
+
+    background-color: #ffffff;
+    color: #57301b;
+
+    text-align: center;
+}
+
+.ending-message p {
+    font-size: 35px;
+}
